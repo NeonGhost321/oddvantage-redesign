@@ -57,13 +57,3 @@ body {
   font-family: var(--ms-font-sans);
   -webkit-font-smoothing: antialiased;
 }
-
-.apollo-logo-img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-  user-select: none;
-  -webkit-user-drag: none;
-}
